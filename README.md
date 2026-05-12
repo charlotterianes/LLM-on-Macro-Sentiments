@@ -48,7 +48,7 @@ python main.py --enable reddit --weight reddit 0.15 --weight polymarket 0.40
 
 ## Data Sources
 
-### Where Each Input Comes From
+### Where Each Input Comes From [**note: edit the below once given database access] 
 
 | Data Type | Default Source | Where Configured | Cost |
 |---|---|---|---|
