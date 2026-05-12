@@ -1,3 +1,5 @@
+[[**note: to search up "[**note:...]" to see areas to work on ]]
+
 # Macro LLM Signal Pipeline — v2.0
 
 LLM-powered macro sentiment aggregation for quantitative portfolio management teams.
@@ -215,7 +217,7 @@ URL: https://polymarket.com | API: https://clob.polymarket.com
 Markets tracked: Fed cut timing (per quarter), ECB/BOJ path, US recession 12m,
 inflation >3%, soft landing, Taiwan/China geo risk, oil >$100.
 
-### LinkedIn (High Quality, Manual Only)
+### LinkedIn (High Quality, Manual Only) [**note: build smth that can parse web data into consumable dataform, here]
 LinkedIn prohibits automated scraping (ToS Section 8.2). Two compliant approaches:
 - Manual: copy post text into `MANUAL_LINKEDIN_POSTS` in `main.py`
 - RapidAPI: ~$10/mo, search: https://rapidapi.com/search/linkedin
@@ -226,7 +228,7 @@ Bill Ackman, Scott Bessent, Cathie Wood, Nouriel Roubini.
 
 Weight: 0.25 (high — these are informed market participants with reputational skin in game).
 
-### Twitter/X (Good, Paid)
+### Twitter/X (Good, Paid) [**note: work on aggregating twitter text form of diff speaker's caricature, correlated with their policy / firm decision]
 Requires Twitter API v2 Basic tier ($100/mo).
 Register: https://developer.twitter.com → Projects & Apps → Keys and Tokens
 
@@ -290,7 +292,7 @@ Each pipeline run produces structured signals across:
 
 Native LLM analysis (no external translation API) for:
 
-| Language | CB | Key Nuance Handled |
+| Language | CB | Key Nuance Handled | [**note:work on this, add more terminologies & assign weightages to each term on positive / negative etc, and explore how else to classify the sentiment of diff terms, and their policy implications] 
 |---|---|---|
 | Chinese (Simplified) | PBOC | 精准/灵活/稳健 qualifier shifts; 跨周期 framing |
 | Japanese | BOJ | 緩やかに回復 vs 堅調; YCC flexibility language |
