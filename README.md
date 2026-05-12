@@ -18,6 +18,8 @@ sentiment_sources.py    ← LinkedIn / Reddit / Twitter / Stocktwits / NewsAPI
 perspectives.py         ← 6-perspective signal decomposition
 signal_aggregator.py    ← Final portfolio signal + regime classification
 main.py                 ← Orchestrator (run this)
+
+[**note: needs pm input on sentiment data source + api for data pull] 
 ```
 
 ---
